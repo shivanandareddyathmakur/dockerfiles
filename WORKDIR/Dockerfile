@@ -1,5 +1,7 @@
 FROM almalinux:9
-RUN cd /tmp
-RUN pwd
+# RUN cd /tmp
+# RUN pwd
+RUN mkdir /app
+WORKDIR /app
 CMD ["sleep", "1000"]
 
